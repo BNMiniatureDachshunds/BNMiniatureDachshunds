@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B&N Miniature Dachshunds</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #fffaf7;
+    color: #333;
+}
+
+.hero {
+    background: url('puppy.jpg') center/cover no-repeat;
+    padding: 140px 20px;
+    text-align: center;
+    color: white;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: overlay;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+nav {
+    background: #6b3e26;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 18px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    color: #6b3e26;
+}
+
+.puppy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.puppy {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.puppy img {
+    width: 100%;
+}
+
+.puppy-info {
+    padding: 15px;
+}
+
+button {
+    background: #6b3e26;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #6b3e26;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<h1>B&N Miniature Dachshunds</h1>
+<p>Elite Bloodlines • Genetic Excellence • Family Raised</p>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#puppies">Puppies</a>
+<a href="#genetics">Genetics</a>
+<a href="#gallery">Gallery</a>
+<a href="#apply">Apply</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We are a dedicated miniature dachshund program focused on producing top-quality puppies with exceptional health, structure, and temperament. Every pairing is carefully selected using genetic testing and real breeding knowledge.</p>
+</section>
+
+<section id="puppies">
+<h2>Available Puppies</h2>
+
+<div class="puppy-grid">
+
+<div class="puppy">
+<img src="puppy.jpg">
+<div class="pupppy-info">
+<h3>Cream Longhair Female</h3>
+<p>Status: Available</p>
+<button onclick="document.getElementById('apply').scrollIntoView()">Apply</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="genetics">
+<h2>Our Genetics Program</h2>
+<p>We DNA test all breeding dogs to ensure we are producing healthy, predictable puppies.</p>
+
+<ul>
+<li>IVDD Risk Testing</li>
+<li>PRA Clear Lines</li>
+<li>Copper Storage Disease</li>
+<li>Full Color Panel (Cream, Dapple, Piebald, etc.)</li>
+</ul>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+
+<div class="gallery">
+<img src="puppy.jpg">
+<img src="puppy.jpg">
+<img src="puppy.jpg">
+<img src="puppy.jpg">
+</div>
+
+</section>
+
+<section id="apply">
+<h2>Puppy Application</h2>
+
+<form action="mailto:Briannasmith788@yahoo.com" method="post" enctype="text/plain">
+<input type="text" name="Name" placeholder="Full Name" required>
+<input type="email" name="Email" placeholder="Email" required>
+<textarea name="Message" placeholder="Tell me about the home you can provide..." rows="5"></textarea>
+<button type="submit">Submit Application</button>
+</form>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: Briannasmith788@yahoo.com</p>
+
+<button onclick="window.location.href='mailto:Briannasmith788@yahoo.com'">
+Email Directly
+</button>
+
+<br><br>
+
+<button onclick="window.location.href='https://paypal.me/YOURUSERNAME'">
+Place Deposit
+</button>
+
+</section>
+
+<section>
+<h2>Purchase Contract</h2>
+<p>Download our puppy contract below:</p>
+<a href="contract.pdf" download>
+<button>Download Contract</button>
+</a>
+</section>
+
+<footer>
+<p>© 2026 B&N Miniature Dachshunds</p>
+</footer>
+
+</body>
+</html>
